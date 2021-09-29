@@ -1,0 +1,1 @@
+To quickly get started with The Centre please download the latest firmware version from Releases and copy 
