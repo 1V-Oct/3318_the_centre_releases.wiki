@@ -5,7 +5,7 @@ Quick Start
 3. Insert SD Card into The Centre
 4. Power on The Centre
 
-Currently there is a bug in detecting SD card upon insert while unit is running therefore it is necessary to either power cycle (power off/on) the unit or Software Reset the unit by pressing Buttons 2+3 and selecting Reset from System Menu
+Currently there is a bug in detecting SD card upon insert while unit is running therefore it is necessary to either power cycle (power off/on) the unit or Software Reset the unit by pressing Buttons 2+3 and selecting Reset from [System Menu]
 
 Now you can enjoy basics of the unit. But that is so little.
 
