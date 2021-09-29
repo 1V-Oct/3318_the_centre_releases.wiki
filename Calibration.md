@@ -1,8 +1,8 @@
-## Why Calibrate?
-
-**TL;DR** [Watch YouTube video that shows Calibration Video](https://www.youtube.com/watch?v=uEFr7RkuP7k) 🤪🤪🤪
+**TL;DR** I came here to calibrate and not read poems... [Watch YouTube video that shows Calibration Video](https://www.youtube.com/watch?v=uEFr7RkuP7k) 🤪🤪🤪
 
 (video link for copy paste: [https://www.youtube.com/watch?v=uEFr7RkuP7k](https://www.youtube.com/watch?v=uEFr7RkuP7k))
+
+## Why Calibrate?
 
 In the ideal world things are well... ideal. Although in real world things are not perfect and this is where term tolerance kicks in. Every electronic component has tolerance. Usually measured in percentage and usually this tolerance is like %1 for resistors and %5 for capacitors. Each circuit contains multiple electronic components and tolerances of those components add together making quite a huge percentage tolerance of the circuit. When circuit is operating the tolerances of this circuit do not change. Tolerance just change component properties at manufacturing stage. Therefore the circuit is always stable but might be slightly off. 
 
