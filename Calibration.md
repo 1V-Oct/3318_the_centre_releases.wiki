@@ -1,4 +1,4 @@
-**TL;DR** I came here to calibrate and not read poems... [Watch YouTube video that shows Calibration Video](https://www.youtube.com/watch?v=uEFr7RkuP7k) 🤪🤪🤪
+**TL;DR** I came here to calibrate and not read poems... [Watch YouTube video that shows Calibration of The Centre](https://www.youtube.com/watch?v=uEFr7RkuP7k) 🤪🤪🤪
 
 (video link for copy paste: [https://www.youtube.com/watch?v=uEFr7RkuP7k](https://www.youtube.com/watch?v=uEFr7RkuP7k))
 
