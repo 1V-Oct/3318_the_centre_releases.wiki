@@ -1,1 +1,12 @@
-To quickly get started with The Centre please download the latest firmware version from [https://github.com/1V-Oct/3318_the_centre_releases/releases](https://github.com/1V-Oct/3318_the_centre_releases/releases) and copy 
+Quick Start
+
+1. Download latest firmware release from [Releases](https://github.com/1V-Oct/3318_the_centre_releases/releases)
+2. Put firmware into SD Card
+3. Insert SD Card into The Centre
+4. Power on The Centre
+
+Currently there is a bug in detecting SD card upon insert while unit is running therefore it is necessary to either power cycle (power off/on) the unit or Software Reset the unit by pressing Buttons 2+3 and selecting Reset from System Menu
+
+Now you can enjoy basics of the unit. But that is so little.
+
+The ultimate setup requires to put sound files into directories on SD card. 
