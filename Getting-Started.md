@@ -9,4 +9,4 @@ Currently there is a bug in detecting SD card upon insert while unit is running 
 
 Now you can enjoy basics of the unit. But that is so little.
 
-The ultimate setup requires to put sound files into directories on SD card. 
+The ultimate setup requires to put sound files into directories on SD card. This requires getting either free or paid wavetables and shapes. Huge collection of free resources can be found in [[Resources|Resources]]
