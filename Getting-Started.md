@@ -1,1 +1,1 @@
-To quickly get started with The Centre please download the latest firmware version from Releases and copy 
+To quickly get started with The Centre please download the latest firmware version from [https://github.com/1V-Oct/3318_the_centre_releases/releases](https://github.com/1V-Oct/3318_the_centre_releases/releases) and copy 
