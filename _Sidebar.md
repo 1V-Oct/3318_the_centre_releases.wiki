@@ -1,6 +1,6 @@
 # [[Home|Home]]
 
-## [[Getting Started|Getting Started]]
-## [[Resources|Resources]]
-## [[System Menu|System Menu]]
-## [[Calibration|Calibration]]
+* [[Getting Started|Getting Started]]
+* [[Resources|Resources]]
+* [[System Menu|System Menu]]
+* [[Calibration|Calibration]]
