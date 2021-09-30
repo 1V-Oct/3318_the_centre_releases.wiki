@@ -7,7 +7,7 @@ Inside this bag you will find:
 * 4 small caps for buttons
 * 5 sets of washer + nut
 
-![](https://github.com/1V-Oct/3318_the_centre_releases.wiki.git/images/accessory_bag.jpg)
+![](https://github.com/1V-Oct/3318_the_centre_releases.wiki/images/accessory_bag.jpg)
 
 ### The Buttons
 
