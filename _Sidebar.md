@@ -6,3 +6,4 @@
 * [[System Menu|System Menu]]
 * [[Calibration|Calibration]]
 * [[Software Update|Software Update]]
+* [[Inputs and Outputs|Inputs and Outputs]]
