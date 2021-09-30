@@ -8,3 +8,7 @@ You will need some [[Resources|Resources]] to get proper sounds of The Centre
 
 
 Performing [[Software Update|Software Update]] is important part of maintaining The Centre. Please always check for new version and try to get the latest software to eliminate all the bugs.
+
+### LEARN ABOUT:
+
+Configuring [[Inputs and Outputs|Inputs and Outputs]]
