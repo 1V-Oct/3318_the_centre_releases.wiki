@@ -11,4 +11,6 @@ Performing [[Software Update|Software Update]] is important part of maintaining 
 
 ### LEARN ABOUT:
 
+Getting Started with The Centre - [[Basics|Basics]] explains menu system and functions
+
 Configuring [[Inputs and Outputs|Inputs and Outputs]]
