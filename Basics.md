@@ -4,7 +4,7 @@ The Centre is basically modular in modular. It can run multiple modules (differe
 
 # SD Card
 
-** NEVER REPLACE SD CARD WITH ANOTHER SD CARD IN RUNNING MODULE - ALWAYS RESET MODULE IF YOU CHANGE TO A DIFFERENT SD CARD **
+**NEVER REPLACE SD CARD WITH ANOTHER SD CARD IN RUNNING MODULE - ALWAYS RESET MODULE IF YOU CHANGE TO A DIFFERENT SD CARD**
 
 SD Card is expected to have following structure:
 ```|
