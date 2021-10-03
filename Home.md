@@ -14,3 +14,22 @@ Performing [[Software Update|Software Update]] is important part of maintaining 
 Getting Started with The Centre - [[Basics|Basics]] explains menu system and functions
 
 Configuring [[Inputs and Outputs|Inputs and Outputs]]
+
+
+### CONTACT
+
+**EMAIL:**  lfo@1voct.com
+
+Bug me via email but be patient. Two hands only. Two hands making synths. No hands left for typing mails. But I will try :)
+
+**DISCORD:** https://discord.gg/pPxQgXhM 
+
+Discord is the best place to chat. We are building community around The Centre
+
+**WhatsApp:**  +852 5160 7348.    http://wa.me/85251607348 
+
+WhatsApp is good but sometimes it takes time to respond.
+
+**Facebook Group:** https://www.facebook.com/groups/454099899174017/  (Maybe someone wants to help manage)
+
+I hope you will love The Centre and I hope you can contribute to make it better!
