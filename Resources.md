@@ -1,4 +1,7 @@
+# Free LFO Shapes
+
 [50 LFOs for Serum FREE by Databroth](https://databroth.gumroad.com/l/GRqHl)
+[Get Into Shape by Psiger](https://psiger.gumroad.com/l/lfoshapes)
 
 https://discover.gumroad.com/?query=serum%20shapes#hmhKd
 
