@@ -5,7 +5,7 @@ Please see video tutorial before I can complete this page:
 
 ***
 
-# Outputs
+# Audio Inputs and Outputs
 
 Every module has configurable output. Every module outputs:
 * Audio Format
@@ -25,9 +25,27 @@ The output Audio destination is set in Settings for each module (press Set butto
 ### Virtual Buffers
 Every module can also sent audio data to **Virtual Buffer** aka **VBuf**. Virtual buffer is used to communicate audio between internal modules.
 
+Every module has configurable input.
+
+Module can take it input from VOUT1-4 channels or from Virtual Buffers. To connect Virtual Buffer Output of a module A to Virtual Buffer Input of module B please first make module A to output to VBuf and then select VBuf as input for module B.
+
 ### _EXAMPLE_
 
 After adding two modules WTO and VCA we will have:
 
-* WTO output to VOUT 1+2 (Green Rectangle on right side shows output channels)
-* VCA output to VOUT 1+2 (Green Rectangle on right side shows output channels)
+* WTO output to VOUT 1+2 (Green Rectangle [1|2] on right side shows output channels)
+* VCA output to VOUT 1+2 (Green Rectangle [1|2] on right side shows output channels)
+
+Go to WTO Settings and change output to VBuf L/R (Stereo Virtual Buffer)
+
+
+After this is set, go back to Main Menu and you will notice that Green Rectangle on the right of WTO module changed to [V|V].
+
+
+Now, select VCA and go to VCA Settings. In Audio Input you can use Encoder to scroll through VOUTs and at the end of the list there will be WTO. Please select WTO.
+
+Now back to main menu:
+
+
+The Purple Square next to VCA indicates that it's input has been connected to [WTO]
+
