@@ -13,7 +13,7 @@ Performing [[Software Update|Software Update]] is important part of maintaining 
 
 Getting Started with The Centre - [[Basics|Basics]] explains menu system and functions
 
-Configuring [[Inputs and Outputs|Inputs and Outputs]]
+Configuring [[Inputs and Outputs|Inputs and Outputs]] and configuring [[CV Control Inputs|CV Control Inputs]]
 
 
 ### CONTACT
