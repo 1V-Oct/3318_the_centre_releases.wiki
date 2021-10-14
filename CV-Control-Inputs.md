@@ -69,6 +69,12 @@ By turning Level 8 Knob we can see that VOUT 2 changes from low rate LFO to audi
 
 Now let's modulate VCO AM (Amplitude Modulation) with LFO:
 
+```
+AM Parameters:
+LVL - LVL 1
+ATT - ATT 1
+CV  - LFO/LFO
+```
 ![7](https://user-images.githubusercontent.com/2561067/137258548-0c41ba25-df29-422c-8cb8-8c5f08239e99.png)
 
 
