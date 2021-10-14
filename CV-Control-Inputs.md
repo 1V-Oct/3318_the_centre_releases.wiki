@@ -50,3 +50,5 @@ Now by patching external LFO to CV input 1 we can control rate of LFO.
 In case we want to have one internal module modulate another we can use virtual CV inputs.
 
 Let's add VCO and LFO. Let's set VCO output buffer to VOUT1 and LFO output buffer to VOUT2 (see 
+
+![i4](https://user-images.githubusercontent.com/2561067/137255332-c1429704-f8f7-4fcd-a44a-49de17b30dc9.png)
