@@ -8,3 +8,4 @@
 * [[Software Update|Software Update]]
 * [[Basics|Basics]]
 * [[Inputs and Outputs|Inputs and Outputs]]
+* [[CV Control Inputs|CV Control Inputs]]
