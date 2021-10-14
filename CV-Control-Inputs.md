@@ -86,3 +86,9 @@ CV input is controlled by output of LFO/LFO - which is LFO output.
 
 By changing Level 8 we change frequency of LFO and with Level 1 and Attenuator 1 kbobs we can scale the magnitude of Amplitude Modulation of VCO by LFO.
 
+Now we can go to main menu and select Patch by pressing Patch button (here you can save and load your patches).
+By default this menu shows control assignments to physical controls:
+
+Below you can see that LVL1 and LVL8 knobs are assigned to VCO and LFO respectively and control AM and FRQC parameters. Attenuator 1 is assigned to VCO and also controls AM.
+
+ ![p1](https://user-images.githubusercontent.com/2561067/137259292-281071f2-b636-41d9-91cc-a024bce66e72.png) ![p2](https://user-images.githubusercontent.com/2561067/137259298-865fffca-95ce-49f9-afec-d6fe14b3b42d.png)
