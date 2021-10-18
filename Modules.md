@@ -11,7 +11,7 @@ Rotating Encoder cycles through samples in current directory.
 ### SMP Settings
 ![smp-s1](https://user-images.githubusercontent.com/2561067/137681592-279ca7d4-a628-4a99-abd5-9cba920109b8.png)
 
-**Audio Output** - Output of generated audio
+**Audio Output** - Output of generated audio. See [[Inputs and Outputs|Inputs and Outputs]]
 
 **Running Mode** - select from:
 
