@@ -34,6 +34,16 @@ Beautiful free noise samples:
 
 [https://www.musicradar.com/news/tech/sampleradar-502-free-noise-hiss-and-crackle-samples-627134](https://www.musicradar.com/news/tech/sampleradar-502-free-noise-hiss-and-crackle-samples-627134)
 
-### Tips
+### Hints and Tips
 
-It's great 
+*DRUMS*
+
+Use SMP as single drum sample triggered by gate signals for example from GAT module (Gate Divider). Use Running Mode: Trigger (Once)
+
+*Sea Waves*
+
+Use SMP as continous sample. Get White Noise from above Resources and run it in Continuous mode (see: Settings). The use LFS with nice triangular shape or LFO with Saw (Use LFO Skew Input to turn Triangle into Saw) and connect LFO or LFS to AM Input of SMP.
+
+Set AM input of SMP to the following:
+
+![smp-am](https://user-images.githubusercontent.com/2561067/137683561-92ca2a67-065a-4a3e-a984-2f11847d3c53.png)
