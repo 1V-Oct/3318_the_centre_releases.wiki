@@ -1,3 +1,9 @@
+## LFS - Low Frequency Shaper (Low Frequency Oscillator generating irregular shapes)
+
+This module creates low frequency oscillations of irregular shapes. The shapes can be imported from .shp format.
+
+
+
 ## SMP - Sample Player / Sample Oscillator
 
 This module allows playing samples either in one shot or continuous mode.
