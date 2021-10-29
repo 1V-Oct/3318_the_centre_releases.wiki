@@ -37,7 +37,8 @@ Rotating Encoder cycles through shapes in current directory.
 **Frequency Coarse** - sets timing in either Hertz or Note Lengths
 **Frequency Fine** - tune the frequency
 
-
+![s1](https://user-images.githubusercontent.com/2561067/139398455-cc8bc55a-827e-471c-92e3-e53998f5ab37.png) ![s4](https://user-images.githubusercontent.com/2561067/139398474-0c777fc6-41f5-4b20-8f55-c0fb82a25129.png)
+_Hz vs BPM modes of LFS Generation_
 
 ## SMP - Sample Player / Sample Oscillator
 
