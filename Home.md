@@ -22,7 +22,8 @@ Configuring [[Inputs and Outputs|Inputs and Outputs]] and configuring [[CV Contr
 
 Bug me via email but be patient. Two hands only. Two hands making synths. No hands left for typing mails. But I will try :)
 
-**DISCORD:** https://discord.gg/pPxQgXhM 
+**DISCORD:** https://discord.gg/wUPmgjJcDk.   *UPDATED LINK, OLD WAS EXPIRED*
+
 
 Discord is the best place to chat. We are building community around The Centre
 
