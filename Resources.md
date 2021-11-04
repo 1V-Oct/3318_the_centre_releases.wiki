@@ -19,4 +19,4 @@ https://blackoctopus-sound.com/product/stay-at-home-beats/
 
 Very nice and free sets of Wavetables:
 
-[https://www.youtube.com/watch?v=Nd5XV8Likz4][https://www.youtube.com/watch?v=Nd5XV8Likz4]
+[https://www.youtube.com/watch?v=Nd5XV8Likz4](https://www.youtube.com/watch?v=Nd5XV8Likz4)
