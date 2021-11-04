@@ -16,3 +16,7 @@ Black Octopus Resources:
 [Freebies 2.5GB](https://blackoctopus-sound.com/free-downloads/)
 
 https://blackoctopus-sound.com/product/stay-at-home-beats/
+
+Very nice and free sets of Wavetables:
+
+[https://www.youtube.com/watch?v=Nd5XV8Likz4][https://www.youtube.com/watch?v=Nd5XV8Likz4]
