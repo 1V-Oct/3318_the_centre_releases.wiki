@@ -18,4 +18,18 @@ To enter Wavetable Editor push [SELECT] button and keep it pressed for around 1 
 The first step of editing wavetable is to adjust desired length (number of waveforms) per wavetable. In main menu select "Len" parameter and press [SELECT] (encoder) to change number of steps.
 
 
-The next step is to load at least two waveforms into two slots. Usually this will be slot 1 (Pos: 1) and slot 64 (Pos: 64). It's done by selecting slot 
+The next step is to load at least two waveforms into two slots. Usually this will be slot 1 (Pos: 1) and slot 64 (Pos: 64). It's done by selecting slot (Pos) and then pressing "File" button and selecting waveform. There is set of waveforms prepared in repository:
+
+[https://github.com/1V-Oct/the_centre_waveforms](https://github.com/1V-Oct/the_centre_waveforms) (and can be downloaded from its Releases section)
+
+1. Select Pos: 1 (Blue Rectangle)
+
+2. Press "Files" button and then press [SELECT] button to select waveform to load.
+
+
+The waveform changes colour from CYAN to GREEN to indicate that there is a waveform at this location.
+
+* GREEN - a FIXED waveform in the memory
+* CYAN - an INTERPOLATED waveform between two FIXED (GREEN waveforms)
+
+3. After loading waveform, press [Tables] button, select Pos: 64 and load another waveform in that slot.
