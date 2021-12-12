@@ -1,3 +1,5 @@
+# Wavetable Editor (for WTO)
+
 Wavetable editor allows creating wavetables by selecting base table modulate it with different parameters and then remodulate it again.
 
 Each wavetable consists of number of waveforms. Each wavetable can be loaded from wavetable file which should be always prepared as:
@@ -13,7 +15,7 @@ Wavetable editor is consists of two paths for tables.
 1. Wavetable morphing - it is using interpolation between wavetables at different steps
 2. Parameter morphing - it is using interpolation between modulating parameters at different steps
 
-To enter Wavetable Editor push [SELECT] button and keep it pressed for around 1 second.
+To enter Wavetable Editor push **[SELECT]** button in the WTO main screen and keep it pressed for around 1 second. Wavetable Editor will be activated with no tables.
 
 The first step of editing wavetable is to adjust desired length (number of waveforms) per wavetable. In main menu select "Len" parameter and press [SELECT] (encoder) to change number of steps.
 
@@ -37,3 +39,9 @@ The waveform changes colour from CYAN to GREEN to indicate that there is a wavef
 * CYAN - an INTERPOLATED waveform between two FIXED (GREEN waveforms)
 
 3. After loading waveform, press [Tables] button, select Pos: 64 and load another waveform in that slot.
+
+![we_pos64](https://user-images.githubusercontent.com/2561067/145714591-cc0fb12a-b0a7-4bc6-bf7c-0c29b1acf266.png)
+
+4. Now by rotating ENCODER we can see interpolated waveforms (CYAN colour) at different positions and fixed (loaded) waveforms (GREEN colour) at positions 1 and 64.
+
+[![out](https://user-images.githubusercontent.com/2561067/145714582-47bfddd3-6527-4585-b856-eeadc825f3da.gif)](![out](https://user-images.githubusercontent.com/2561067/145714582-47bfddd3-6527-4585-b856-eeadc825f3da.gif))
