@@ -17,6 +17,7 @@ To enter Wavetable Editor push [SELECT] button and keep it pressed for around 1 
 
 The first step of editing wavetable is to adjust desired length (number of waveforms) per wavetable. In main menu select "Len" parameter and press [SELECT] (encoder) to change number of steps.
 
+![we_len](https://user-images.githubusercontent.com/2561067/145704075-56293add-a2a7-41a3-a83d-09c173779188.png)
 
 The next step is to load at least two waveforms into two slots. Usually this will be slot 1 (Pos: 1) and slot 64 (Pos: 64). It's done by selecting slot (Pos) and then pressing "File" button and selecting waveform. There is set of waveforms prepared in repository:
 
@@ -24,8 +25,11 @@ The next step is to load at least two waveforms into two slots. Usually this wil
 
 1. Select Pos: 1 (Blue Rectangle)
 
+![we_pos1](https://user-images.githubusercontent.com/2561067/145704076-447cca63-8db4-4961-9679-dc0e556f1325.png)
+
 2. Press "Files" button and then press [SELECT] button to select waveform to load.
 
+![we_file_before_load](https://user-images.githubusercontent.com/2561067/145704073-32155e4f-02ff-4585-8272-1f2ed9f79c2d.png)      ![we_file_after_load](https://user-images.githubusercontent.com/2561067/145704072-40b3c2f8-c6f6-4c47-a412-6d2348aa3df3.png)
 
 The waveform changes colour from CYAN to GREEN to indicate that there is a waveform at this location.
 
