@@ -47,3 +47,29 @@ Rotating Encoder cycles through shapes in current directory.
 
 _Hz vs BPM modes of LFS Generation_
 
+## Shape Editor Menu
+
+* **Add**   - Splits segment in half adding one point in the middle of segment
+* **Del**   - Deletes current segment
+* **Curve** - Switches **[LVL8]** knob to help edit segment curvature
+* **Len**.  - Switches **[LVL8]** knob to help adjust segment length
+* **Back**  - Comes back to LFS Main Menu
+
+In shape editor use encoder to navigate between points and segments. Pressing down **[SELECT]** (encoder down) will adjust position of neighbouring points to horizontal levelled position (change of Y coordinate) or to vertically levelled position (change of X coordinate).
+
+Selecting point or segment and pressign **[SELECT]** has following result:
+
+_**Segment**_  - the X coordinate of next point will be changed to X coordinate of current point creating vertical alignment. Below is illustration - the right point of the shape will get aligned to left point of shape creating vertical line after pressing **[SELECT]**.
+
+![lfs_v1](https://user-images.githubusercontent.com/2561067/145773971-08af5b26-050b-4946-adf2-e87849ff2480.png)
+![lfs_v2](https://user-images.githubusercontent.com/2561067/145773973-fc6101ec-0f1e-4149-942c-e903a98c852a.png)
+
+_**Point**_.   - the Y coordinate (height) of _next_ point will get aligned to Y coordinate (height) of current selected point creating horizontal line. Below illustrated is selected segment length, then selection of start point and after pressing **[SELECT]** the segment becomes horizontal.
+
+![lfs_h1](https://user-images.githubusercontent.com/2561067/145773962-e2ac9397-0640-40d0-8304-96f5ffe87de3.png)
+![lfs_h2](https://user-images.githubusercontent.com/2561067/145773967-d94e7c4b-0d69-4438-9d0e-e2cf5a60b294.png)
+![lfs_h3](https://user-images.githubusercontent.com/2561067/145773968-d41ce5a5-ca25-4386-a3c3-8f08c3954700.png)
+
+
+
+
