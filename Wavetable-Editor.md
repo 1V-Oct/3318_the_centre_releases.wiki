@@ -111,10 +111,10 @@ After setting parameters at different locations and moving through the same wave
 
 Main Menu consists of 4 functions assigned to buttons:
 
-**Edit**    - Opens Edit menu (see below)
-**SaveAs**  - Save waveform
-**Files**   - Opens File Menu of Wavetable Editor
-**Back**    - Return to Wavetable Module
+* **Edit**    - Opens Edit menu (see below)
+* **SaveAs**  - Save waveform
+* **Files**   - Opens File Menu of Wavetable Editor
+* **Back**    - Return to Wavetable Module
 
 _**ENCODER:**_
 
@@ -122,10 +122,10 @@ Use encoder to navigate between Len and Pos options. Press **[SELECT]** (push en
 
 ## Files Menu
 
-**Edit**    - Opens Edit menu (see below)
-**SaveAs**  - Save waveform
-**Tables**  - Returns to Main Menu
-**Back**    - Return to Wavetable Module
+* **Edit**    - Opens Edit menu (see below)
+* **SaveAs**  - Save waveform
+* **Tables**  - Returns to Main Menu
+* **Back**    - Return to Wavetable Module
 
 _**ENCODER:**_
 
@@ -135,19 +135,19 @@ Press [SELECT] to open file browser. Rotate encoder to select next/previous wave
 
 ### Edit menu Stage 1
 
-**Copy**    - Copies waveform and parameters from current location and opens _**Edit Menu Stage 2**_
-**Rst PM**  - Resets Parameters at current position
-**Rst WF**  - Resets Waveform at current position (the waveform will get interpolated from neighbouring waveforms)
-**Back**    - Return to Main Menu
+* **Copy**    - Copies waveform and parameters from current location and opens _**Edit Menu Stage 2**_
+* **Rst PM**  - Resets Parameters at current position
+* **Rst WF**  - Resets Waveform at current position (the waveform will get interpolated from neighbouring waveforms)
+* **Back**    - Return to Main Menu
 
 ### Edit menu Stage 1
 
-**Clear**   - Clears Copy/Paste buffer and returns to _**Edit Menu Stage 1**_
-**Pas PM**  - Paste only parameters from copy buffer to the current position
-**Pas WF**  - Paste only waveform from copy buffer to the current position
-**Back**    - Return to Main Menu
+* **Clear**   - Clears Copy/Paste buffer and returns to _**Edit Menu Stage 1**_
+* **Pas PM**  - Paste only parameters from copy buffer to the current position
+* **Pas WF**  - Paste only waveform from copy buffer to the current position
+* **Back**    - Return to Main Menu
 
 _**ENCODER:**_
 
-**Rotate**   - Change position in wavetable
-**[SELECT]** - Burn in parameters and waveform - takes interpolated or fixed parameters and waveform after recalculation and turns it into proper waveform (resets parameters)
+* **Rotate**   - Change position in wavetable
+* **[SELECT]** - Burn in parameters and waveform - takes interpolated or fixed parameters and waveform after recalculation and turns it into proper waveform (resets parameters)
