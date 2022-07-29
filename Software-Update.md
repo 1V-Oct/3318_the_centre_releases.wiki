@@ -7,4 +7,4 @@ Software Update is the most important process for The Centre as software will ge
 5. Go to [[System Menu]] and check firmware version. 
 
 **_NOTE:_**
-_Sometimes Safari, Explorer and other browsers add some extra bits to the filename like '(1)' or _1 to indicate that it is different file than already downloaded._
+_Sometimes Safari, Explorer and other browsers add some extra bits to the filename like '(1)' or -1 to indicate that it is different file than already downloaded._ In that case please make sure to rename file to: _the_centre_v4.fwx_
